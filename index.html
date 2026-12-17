@@ -105,12 +105,11 @@
             align-items: end;
             padding: calc(var(--header) + 2rem) var(--gutter) clamp(2.5rem, 8vh, 5.5rem);
         }
-        /* Transparent cut-out. Cropped at the bottom where the shoulders reach the photo's side edges. */
         .hero-photo {
-            position: absolute; bottom: 0; right: 0;
-            width: min(52vw, 108svh);
+            position: absolute; bottom: 0; right: calc(var(--gutter) + clamp(1.75rem, 3.4vw, 3.25rem) + 1vw);
+            width: min(36vw, 54svh);
         }
-        .hero-photo img { width: 100%; height: auto; aspect-ratio: 1254 / 1050; object-fit: cover; object-position: top; filter: brightness(var(--photo-dim)); }
+        .hero-photo img { width: 100%; height: auto; filter: brightness(var(--photo-dim)); }
         .hero-text { position: relative; z-index: 2; max-width: 36rem; }
         .greeting { font-size: 1.25rem; font-weight: 500; }
         .hero h1 {
@@ -265,7 +264,7 @@
             .site-nav.is-open { display: flex; }
             .site-nav a { padding: .65rem 0; }
             .hero { min-height: 0; padding-bottom: 0; }
-            .hero-photo { position: relative; right: auto; justify-self: center; width: min(100%, 26rem); margin-top: 1.5rem; }
+            .hero-photo { position: relative; right: auto; justify-self: center; width: min(78%, 19rem); margin-top: 1.5rem; }
             .hero h1 { font-size: clamp(3.4rem, 18vw, 7rem); }
             .hero-intro, .hero-actions { max-width: 27rem; }
             .hero-kana { font-size: 1.5rem; }
@@ -334,7 +333,7 @@
                     <a class="text-link" href="#portfolio">See my projects</a>
                 </div>
             </div>
-            <div class="hero-photo"><img src="portfolio-images/portrait.webp" alt="Portrait of Rodgel Dantes" width="1254" height="1254" fetchpriority="high"></div>
+            <div class="hero-photo"><img src="portfolio-images/portrait.webp?v=2" alt="Portrait of Rodgel Dantes" width="955" height="1481" fetchpriority="high"></div>
         </section>
 
         <section class="section" id="about">
